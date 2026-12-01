@@ -7,6 +7,7 @@
     const status = document.getElementById("music-status");
     const volume = document.getElementById("music-volume");
     const level = document.getElementById("music-level");
+    const autoplayFallback = new AbortController();
     audio.volume = Number(volume.value) / 100;
 
     function syncPlayback() {
@@ -16,18 +17,37 @@
       if (audio.error) status.textContent = "Audio unavailable";
     }
 
-    toggle.addEventListener("click", async () => {
-      if (!audio.paused) {
-        audio.pause();
-        return;
-      }
+    async function startPlayback() {
       try {
         await audio.play();
       } catch (error) {
-        if (error.name !== "AbortError" && audio.paused) status.textContent = "Audio unavailable";
+        if (!audio.paused || error.name === "AbortError") return;
+        if (error.name === "NotAllowedError") {
+          status.textContent = autoplayFallback.signal.aborted ? "Press Play music" : "Starts on first interaction";
+          return;
+        }
+        autoplayFallback.abort();
+        status.textContent = "Audio unavailable";
       }
+    }
+
+    function startOnInteraction(event) {
+      if (!event.isTrusted || toggle.contains(event.target)) return;
+      if (event.type === "keydown" && event.key !== "Enter" && event.key !== " ") return;
+      autoplayFallback.abort();
+      if (audio.paused) startPlayback();
+    }
+
+    toggle.addEventListener("click", () => {
+      autoplayFallback.abort();
+      if (audio.paused) startPlayback();
+      else audio.pause();
     });
-    for (const event of ["playing", "pause", "error"]) audio.addEventListener(event, syncPlayback);
+    audio.addEventListener("playing", () => {
+      autoplayFallback.abort();
+      syncPlayback();
+    });
+    for (const event of ["pause", "error"]) audio.addEventListener(event, syncPlayback);
     volume.addEventListener("input", () => {
       audio.volume = Number(volume.value) / 100;
       level.value = volume.value + "%";
@@ -40,6 +60,11 @@
       player.open = false;
       summary.focus();
     });
+
+    const fallbackOptions = { capture: true, signal: autoplayFallback.signal };
+    document.addEventListener("click", startOnInteraction, fallbackOptions);
+    document.addEventListener("keydown", startOnInteraction, fallbackOptions);
+    startPlayback();
   }
 
   function start() {

@@ -33,4 +33,4 @@ The Genshin Impact Version 5.3 cover illustrates the January 1 update featured i
 
 ## Public web edition
 
-The music-note control opens a panel with play, pause and volume controls for “Space Walk” by HOYO-MiX. Playback starts on request and can continue while the panel is closed. The built site opens offline as `docs/index.html` with the soundtrack in `docs/assets/`.
+The music-note control opens a panel with play, pause and volume controls for “Space Walk” by HOYO-MiX. Playback starts at 50% when the page opens, or on the first click or keyboard activation when the browser requires one. A manual pause lasts until the visitor selects Play music again. The built site opens offline as `docs/index.html` with the soundtrack in `docs/assets/`.
