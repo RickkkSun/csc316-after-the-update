@@ -11,7 +11,7 @@
 <p align="center">
   <strong><a href="https://rickkksun.github.io/csc316-after-the-update/">Open the live website</a></strong>
   &nbsp;|&nbsp;
-  <strong>Video demo</strong><!-- Add the video link here. -->
+  <strong><a href="https://drive.google.com/file/d/1F2K6XxZb7bRWsafJCSZ7JiRfyJhcmhvu/view">Video demo</a></strong>
   &nbsp;|&nbsp;
   <strong><a href="#storyline">Storyline</a></strong>
   &nbsp;|&nbsp;
