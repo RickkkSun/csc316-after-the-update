@@ -5689,43 +5689,57 @@ window.PROTOTYPE_DATA = {
     const volume = document.getElementById("music-volume");
     const level = document.getElementById("music-level");
     const autoplayFallback = new AbortController();
+    let pendingPlayback = null;
     audio.volume = Number(volume.value) / 100;
 
     function syncPlayback() {
-      const playing = !audio.paused && !audio.error;
-      toggle.textContent = playing ? "Pause music" : "Play music";
-      status.textContent = playing ? "Playing" : "Paused";
+      const active = (pendingPlayback || !audio.paused) && !audio.error;
+      toggle.textContent = active ? "Pause music" : "Play music";
       if (audio.error) status.textContent = "Audio unavailable";
+      else if (pendingPlayback) status.textContent = "Loading music…";
+      else status.textContent = active ? "Playing" : "Paused";
     }
 
     async function startPlayback() {
+      if (pendingPlayback || !audio.paused) return;
+      const request = Symbol();
+      pendingPlayback = request;
+      syncPlayback();
       try {
         await audio.play();
       } catch (error) {
-        if (!audio.paused || error.name === "AbortError") return;
+        if (pendingPlayback !== request) return;
+        pendingPlayback = null;
+        syncPlayback();
+        if (error.name === "AbortError") return;
         if (error.name === "NotAllowedError") {
           status.textContent = autoplayFallback.signal.aborted ? "Press Play music" : "Starts on first interaction";
           return;
         }
         autoplayFallback.abort();
         status.textContent = "Audio unavailable";
+        return;
       }
+      if (pendingPlayback !== request) return;
+      pendingPlayback = null;
+      autoplayFallback.abort();
+      syncPlayback();
     }
 
     function startOnInteraction(event) {
       if (!event.isTrusted || toggle.contains(event.target)) return;
       if (event.type === "keydown" && event.key !== "Enter" && event.key !== " ") return;
-      autoplayFallback.abort();
-      if (audio.paused) startPlayback();
+      startPlayback();
     }
 
     toggle.addEventListener("click", () => {
       autoplayFallback.abort();
-      if (audio.paused) startPlayback();
-      else audio.pause();
-    });
-    audio.addEventListener("playing", () => {
-      autoplayFallback.abort();
+      if (!pendingPlayback && audio.paused) {
+        startPlayback();
+        return;
+      }
+      pendingPlayback = null;
+      audio.pause();
       syncPlayback();
     });
     for (const event of ["pause", "error"]) audio.addEventListener(event, syncPlayback);
