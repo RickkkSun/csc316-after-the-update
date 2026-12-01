@@ -10,8 +10,7 @@
 
 **[Open the live website](https://rickkksun.github.io/csc316-after-the-update/)**
 
-<!-- Demo video link goes here. -->
-&nbsp;
+**Video demo** <!-- Add the video link here. -->
 
 **[Storyline](#storyline)** | **[Read the data](#the-data)**
 
