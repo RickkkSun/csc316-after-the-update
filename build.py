@@ -40,6 +40,11 @@ def inline_js(path):
 
 def build():
     html = (SOURCE / "index.html").read_text()
+    html = re.sub(
+        r'(<link rel="icon"[^>]* href=")(assets/[^"]+)',
+        lambda match: match[1] + data_uri(SOURCE / match[2]),
+        html,
+    )
     html = html.replace('<link rel="stylesheet" href="style.css">', inline_css(SOURCE / "style.css"))
     chart_style = SOURCE / "charts.css"
     html = html.replace("<!-- CHART_STYLES -->", inline_css(chart_style) if chart_style.exists() else "")
