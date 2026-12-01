@@ -1,4 +1,19 @@
-# After the Update
+<h1 align="center">✨ After the Update ✨</h1>
+
+<p align="center"><strong>Rick Sun, Ina Wang, and Haiwen Yi</strong></p>
+
+<p align="center">
+  <a href="https://rickkksun.github.io/csc316-after-the-update/"><img src="./docs/images/hero.png" alt="The After the Update homepage, with illustrated game characters and the Enter the story button" width="960"></a>
+</p>
+
+---
+
+**[Open the live website](https://rickkksun.github.io/csc316-after-the-update/)**
+
+<!-- Demo video link goes here. -->
+&nbsp;
+
+**[Storyline](#storyline)** | **[Read the data](#the-data)**
 
 [![Demo on GitHub Pages](https://img.shields.io/badge/demo-GitHub%20Pages-2b8a5b)](https://rickkksun.github.io/csc316-after-the-update/)
 [![Frontend HTML, CSS and JavaScript](https://img.shields.io/badge/frontend-HTML%20%2F%20CSS%20%2F%20JS-e65a35)](website/)
@@ -6,19 +21,19 @@
 [![Pipeline on Python 3.10 or newer](https://img.shields.io/badge/pipeline-Python%203.10%2B-2b668e)](pipeline/)
 [![Licenses and credits](https://img.shields.io/badge/licenses-see%20notices-2278a7)](LICENSES.md)
 
+## Storyline
+
+### 1. Setting
+
+We built this interactive data story for players who see a ranking screenshot in a game community and want to know what happened after the camera stopped rolling.
+
 **Four games. Eighteen releases. One group chat ready to call the race too early.**
 
 Brant's release climbed **157 places**. Mavuika's climbed **45**. The victory emotes are already in the chat. Whose update actually ranked higher, and who was still in the Top 50 a week later?
 
 Make your pick before you open the reveal.
 
-**[Explore the live story](https://rickkksun.github.io/csc316-after-the-update/)** | [Read the data](#the-data) | [Run it locally](#run-it-locally)
-
-[![After the Update opening scene, with Genshin Impact artwork and a button to explore the ranking story](docs/images/hero.png)](https://rickkksun.github.io/csc316-after-the-update/)
-
-## The story
-
-We built this interactive data story for players who see a ranking screenshot in a game community and want to know what happened after the camera stopped rolling.
+### 2. Rising Insights
 
 | Chapter | What to try | What it reveals |
 | :-- | :-- | :-- |
@@ -31,7 +46,7 @@ We built this interactive data story for players who see a ranking screenshot in
 
 Select Furina’s Day 7 portrait in Staying power to reveal **March 11, #48 and 7 of 13 days in the Top 50** for the March 4 release. Choose **See daily ranks** to follow the same release day by day.
 
-### Back to the group chat
+### 3. Aha Moment
 
 The opening pair returns after Daily paths, this time with the week that followed.
 
@@ -44,6 +59,8 @@ The opening pair returns after Daily paths, this time with the week that followe
 | Day 7 rank | #159 | #15 |
 
 ![The Aha scene places Brant and Mavuika side by side with gain, early peak, Top 50 days and Day 7 rank](docs/images/aha.png)
+
+### 4. Solution & Next Steps
 
 When the next screenshot lands, check **where the game started**, **how high it reached** and **how it held up**. Use the same chart and the same time windows for both releases.
 
@@ -107,9 +124,6 @@ The data script checks the source records, aligns the release windows and regene
 | `docs/` | Data dictionary and README images. |
 | `DESIGN.md` | Design decisions behind the storyboard and the interactive charts. |
 
-## Team and credits
-
-**Rick Sun, Ina Wang and Haiwen Yi**  
-CSC316 Data Visualization, University of Toronto.
+## Credits
 
 The music-note control links to the official release of “Space Walk” by HOYO-MiX. Character and background artwork retain their respective creator credits. The site lists the original sources, and the repository includes the [artwork credits](website/assets/game-artwork-sources.txt), [portrait credits](website/assets/character-art-sources.txt), [DINish font license](website/assets/DINish-OFL.txt) and [D3 license](website/vendor/D3-LICENSE).
