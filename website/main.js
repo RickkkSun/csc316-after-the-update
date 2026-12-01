@@ -1,5 +1,24 @@
 (function () {
+  function initMusic() {
+    const player = document.getElementById("music-player");
+    const summary = player.querySelector("summary");
+    const frame = player.querySelector("iframe");
+
+    player.addEventListener("toggle", () => {
+      if (player.open && !frame.hasAttribute("src")) frame.src = frame.dataset.src;
+    });
+    document.addEventListener("click", event => {
+      if (player.open && !player.contains(event.target)) player.open = false;
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key !== "Escape" || !player.open) return;
+      player.open = false;
+      summary.focus();
+    });
+  }
+
   function start() {
+    initMusic();
     const navigation = window.UpdateNavigation;
     const charts = window.UpdateCharts;
     const data = window.PROTOTYPE_DATA;

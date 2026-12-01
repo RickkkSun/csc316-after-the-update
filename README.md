@@ -8,17 +8,23 @@
 
 ---
 
-**[Open the live website](https://rickkksun.github.io/csc316-after-the-update/)**
+<p align="center">
+  <strong><a href="https://rickkksun.github.io/csc316-after-the-update/">Open the live website</a></strong>
+  &nbsp;|&nbsp;
+  <strong>Video demo</strong><!-- Add the video link here. -->
+  &nbsp;|&nbsp;
+  <strong><a href="#storyline">Storyline</a></strong>
+  &nbsp;|&nbsp;
+  <strong><a href="#the-data">Read the data</a></strong>
+</p>
 
-**Video demo** <!-- Add the video link here. -->
-
-**[Storyline](#storyline)** | **[Read the data](#the-data)**
-
-[![Demo on GitHub Pages](https://img.shields.io/badge/demo-GitHub%20Pages-2b8a5b)](https://rickkksun.github.io/csc316-after-the-update/)
-[![Frontend HTML, CSS and JavaScript](https://img.shields.io/badge/frontend-HTML%20%2F%20CSS%20%2F%20JS-e65a35)](website/)
-[![Charts built with D3 7.9](https://img.shields.io/badge/charts-D3%207.9-f0a13d)](website/charts.js)
-[![Pipeline on Python 3.10 or newer](https://img.shields.io/badge/pipeline-Python%203.10%2B-2b668e)](pipeline/)
-[![Licenses and credits](https://img.shields.io/badge/licenses-see%20notices-2278a7)](LICENSES.md)
+<p align="center">
+  <a href="https://rickkksun.github.io/csc316-after-the-update/"><img alt="Demo on GitHub Pages" src="https://img.shields.io/badge/demo-GitHub%20Pages-2b8a5b"></a>
+  <a href="./website/"><img alt="Frontend HTML, CSS and JavaScript" src="https://img.shields.io/badge/frontend-HTML%20%2F%20CSS%20%2F%20JS-e65a35"></a>
+  <a href="./website/charts.js"><img alt="Charts built with D3 7.9" src="https://img.shields.io/badge/charts-D3%207.9-f0a13d"></a>
+  <a href="./pipeline/"><img alt="Pipeline on Python 3.10 or newer" src="https://img.shields.io/badge/pipeline-Python%203.10%2B-2b668e"></a>
+  <a href="./LICENSES.md"><img alt="Licenses and credits" src="https://img.shields.io/badge/licenses-see%20notices-2278a7"></a>
+</p>
 
 ## Storyline
 
@@ -125,4 +131,4 @@ The data script checks the source records, aligns the release windows and regene
 
 ## Credits
 
-The music-note control links to the official release of “Space Walk” by HOYO-MiX. Character and background artwork retain their respective creator credits. The site lists the original sources, and the repository includes the [artwork credits](website/assets/game-artwork-sources.txt), [portrait credits](website/assets/character-art-sources.txt), [DINish font license](website/assets/DINish-OFL.txt) and [D3 license](website/vendor/D3-LICENSE).
+The music-note control opens an optional Apple Music player for “Space Walk” by HOYO-MiX. The player requires an internet connection. Character and background artwork retain their respective creator credits. The site lists the original sources, and the repository includes the [artwork credits](website/assets/game-artwork-sources.txt), [portrait credits](website/assets/character-art-sources.txt), [DINish font license](website/assets/DINish-OFL.txt) and [D3 license](website/vendor/D3-LICENSE).

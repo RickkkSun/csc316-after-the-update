@@ -33,4 +33,4 @@ The Genshin Impact Version 5.3 cover illustrates the January 1 update featured i
 
 ## Public web edition
 
-The public site links to [the official release of “Space Walk” by HOYO-MiX](https://music.apple.com/us/song/1678543798). The linked track is optional, and the data story opens offline as `docs/index.html`.
+The music-note control opens the official Apple Music player for [“Space Walk” by HOYO-MiX](https://music.apple.com/us/song/1678543798). The player loads when the panel is opened and requires an internet connection. The data story opens offline as `docs/index.html`.
