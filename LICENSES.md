@@ -7,5 +7,7 @@ After the Update was created by Rick Sun, Ina Wang and Haiwen Yi for CSC316 Data
 | D3 7.9 | ISC license. See the [vendored license](website/vendor/D3-LICENSE). |
 | DINish Latin | SIL Open Font License 1.1. See the [font notice](website/assets/DINish-OFL.txt). |
 | Game artwork, icons and character portraits | See the [artwork sources](website/assets/game-artwork-sources.txt) and the [portrait sources](website/assets/character-art-sources.txt). Their respective owners retain their rights. |
-| “Space Walk” by HOYO-MiX | Playback is provided by Apple Music’s official player. See the [original soundtrack listing](https://music.apple.com/us/song/1678543798). |
+| “Space Walk” by HOYO-MiX | Honkai: Star Rail – Out of Control. ℗ 2023 miHoYo. |
 | Ranking observations and release dates | See the [data dictionary and sources](docs/data-dictionary.md) for the Qimai chart and official release announcements. |
+
+Honkai: Star Rail materials © miHoYo. All rights in third-party properties outside Honkai: Star Rail, including intellectual property rights, belong to their respective owners.

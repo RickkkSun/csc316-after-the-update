@@ -98,7 +98,7 @@ Browse the [data dictionary](docs/data-dictionary.md), [pipeline notes](pipeline
 
 ### Open the standalone build
 
-Download or clone the repository and open `docs/index.html` in a modern browser. The charts, fonts and CSV downloads are bundled in that file. The original source links open external sites.
+Download or clone the repository and open `docs/index.html` in a modern browser. The charts, fonts and CSV downloads are bundled in the page. The optional soundtrack is stored alongside it in `docs/assets/`. The original source links open external sites.
 
 ### Run the editable site
 
@@ -117,7 +117,7 @@ python3 -B pipeline/build_event_data.py
 python3 -B build.py
 ```
 
-The data script checks the source records, aligns the release windows and regenerates the chart payloads and CSV files. The build script bundles the website into `docs/index.html`, the same standalone file served by GitHub Pages. Both scripts use the Python standard library. The browser uses HTML, CSS and vanilla JavaScript with vendored **D3 7.9**.
+The data script checks the source records, aligns the release windows and regenerates the chart payloads and CSV files. The build script writes `docs/index.html` and copies the soundtrack into `docs/assets/`. GitHub Pages serves those same files. Both scripts use the Python standard library. The browser uses HTML, CSS and vanilla JavaScript with vendored **D3 7.9**.
 
 ## Repository map
 
@@ -131,4 +131,4 @@ The data script checks the source records, aligns the release windows and regene
 
 ## Credits
 
-The music-note control opens an optional Apple Music player for “Space Walk” by HOYO-MiX. The player requires an internet connection. Character and background artwork retain their respective creator credits. The site lists the original sources, and the repository includes the [artwork credits](website/assets/game-artwork-sources.txt), [portrait credits](website/assets/character-art-sources.txt), [DINish font license](website/assets/DINish-OFL.txt) and [D3 license](website/vendor/D3-LICENSE).
+The music-note control plays “Space Walk” by HOYO-MiX from the Honkai: Star Rail soundtrack. The recording is credited to miHoYo. Character and background artwork retain their respective creator credits. The site lists the original sources, and the repository includes the [license notices](LICENSES.md), [artwork credits](website/assets/game-artwork-sources.txt), [portrait credits](website/assets/character-art-sources.txt), [DINish font license](website/assets/DINish-OFL.txt) and [D3 license](website/vendor/D3-LICENSE).

@@ -24,13 +24,12 @@
           <div class="music-panel">
             <strong>Space Walk</strong>
             <p class="music-credit">Honkai: Star Rail · HOYO-MiX</p>
-            <iframe
-              title="Play Space Walk by HOYO-MiX"
-              data-src="https://embed.music.apple.com/us/album/honkai-star-rail-out-of-control-original-game-soundtrack/1678543546?i=1678543798"
-              allow="autoplay; encrypted-media"
-              sandbox="allow-scripts allow-same-origin allow-popups allow-forms allow-storage-access-by-user-activation"
-            ></iframe>
-            <p class="music-note">30-second preview. <a href="https://music.apple.com/us/song/1678543798" target="_blank" rel="noopener noreferrer">Open in Apple Music</a></p>
+            <div class="music-actions">
+              <button id="music-toggle" type="button">Play music</button>
+              <span id="music-status" role="status">Paused</span>
+            </div>
+            <label for="music-volume">Volume <output id="music-level" for="music-volume">50%</output></label>
+            <input id="music-volume" type="range" min="0" max="100" value="50">
           </div>
         </details>
       </div>
@@ -256,10 +255,10 @@
             <dt>Background artwork</dt><dd><a href="https://blog.playstation.com/2024/12/20/genshin-impact-version-5-3-adds-the-raging-battle-churns/">Genshin Impact</a> · <a href="https://blog.playstation.com/tachyon/2025/01/37f8f55b0888e7d31d88e503519adea975fa27b0-scaled.jpg">Star Rail</a> · <a href="https://blog.playstation.com/tachyon/2045/03/5cf8e80bb01a9d97a5cf5681a4ce37f02c77aef3.jpg">Wuthering Waves</a> · <a href="https://raw.githubusercontent.com/yuanyan3060/Arknights-Bot-Resource/HEAD/skin/char_2026_yu_2b.png">Arknights</a></dd>
             <dt>Character portraits</dt><dd><a href="https://enka.network/ui/UI_AvatarIcon_Mavuika.png">Enka.Network</a> · <a href="https://github.com/Mar-7th/StarRailRes">StarRailRes</a> · <a href="https://github.com/ryanbenson/wuthering-waves-assets">Wuthering Waves Assets</a> · <a href="https://github.com/yuanyan3060/Arknights-Bot-Resource">Arknights Bot Resource</a></dd>
             <dt>Team cat cakes</dt><dd>Created for this project with OpenAI image generation.</dd>
-            <dt>Soundtrack reference</dt><dd><a href="https://music.apple.com/us/song/1678543798">“Space Walk” by HOYO-MiX · Honkai: Star Rail</a></dd>
+            <dt>Soundtrack</dt><dd>“Space Walk” by HOYO-MiX · Honkai: Star Rail – Out of Control · ℗ 2023 miHoYo</dd>
             <dt>Charts and type</dt><dd><a href="https://d3js.org/">D3</a> · <a href="https://github.com/playbeing/dinish">DINish</a></dd>
           </dl>
-          <p class="credit-note">Music and artwork belong to their respective rights holders. This independent student project is unaffiliated with HoYoverse, Kuro Games and Hypergryph.</p>
+          <p class="credit-note">Honkai: Star Rail materials © miHoYo. All rights in third-party properties outside Honkai: Star Rail, including intellectual property rights, belong to their respective owners. This independent student project is unaffiliated with HoYoverse, Kuro Games and Hypergryph.</p>
           <a class="bridge-next" href="#intro"><span aria-hidden="true">↑</span> Back to the beginning</a>
         </div>
       </section>
@@ -268,6 +267,7 @@
   </main>
 
   <footer class="site-footer"><div class="page-width"><a href="#intro" data-story-jump="intro">After the Update</a><span>CSC316 · University of Toronto</span></div></footer>
+  <audio id="background-music" preload="none" loop src="assets/space-walk.mp3"></audio>
   <script src="vendor/d3.min.js" defer></script>
   <script src="data/prototype-data.js" defer></script>
   <script src="navigation.js" defer></script>

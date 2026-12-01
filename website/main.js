@@ -2,10 +2,35 @@
   function initMusic() {
     const player = document.getElementById("music-player");
     const summary = player.querySelector("summary");
-    const frame = player.querySelector("iframe");
+    const audio = document.getElementById("background-music");
+    const toggle = document.getElementById("music-toggle");
+    const status = document.getElementById("music-status");
+    const volume = document.getElementById("music-volume");
+    const level = document.getElementById("music-level");
+    audio.volume = Number(volume.value) / 100;
 
-    player.addEventListener("toggle", () => {
-      if (player.open && !frame.hasAttribute("src")) frame.src = frame.dataset.src;
+    function syncPlayback() {
+      const playing = !audio.paused && !audio.error;
+      toggle.textContent = playing ? "Pause music" : "Play music";
+      status.textContent = playing ? "Playing" : "Paused";
+      if (audio.error) status.textContent = "Audio unavailable";
+    }
+
+    toggle.addEventListener("click", async () => {
+      if (!audio.paused) {
+        audio.pause();
+        return;
+      }
+      try {
+        await audio.play();
+      } catch (error) {
+        if (error.name !== "AbortError" && audio.paused) status.textContent = "Audio unavailable";
+      }
+    });
+    for (const event of ["playing", "pause", "error"]) audio.addEventListener(event, syncPlayback);
+    volume.addEventListener("input", () => {
+      audio.volume = Number(volume.value) / 100;
+      level.value = volume.value + "%";
     });
     document.addEventListener("click", event => {
       if (player.open && !player.contains(event.target)) player.open = false;

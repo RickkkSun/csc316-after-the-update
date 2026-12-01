@@ -1,8 +1,9 @@
-"""Build the site as a single HTML file that can also be opened offline."""
+"""Build the offline-capable site and copy its optional soundtrack."""
 
 import base64
 from pathlib import Path
 import re
+from shutil import copyfile
 
 
 ROOT = Path(__file__).resolve().parent
@@ -56,7 +57,12 @@ def build():
     )
     notice = "\n\n".join(path.read_text() for path in licenses)
     html = html.replace("</body>", f"<!-- Bundled asset licenses\n{notice}\n-->\n</body>")
-    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    soundtrack = Path("assets/space-walk.mp3")
+    audio_output = OUTPUT.parent / soundtrack
+    audio_output.parent.mkdir(parents=True, exist_ok=True)
+    audio_temporary = audio_output.with_suffix(".tmp")
+    copyfile(SOURCE / soundtrack, audio_temporary)
+    audio_temporary.replace(audio_output)
     temporary = OUTPUT.with_suffix(".tmp")
     temporary.write_text(html)
     temporary.replace(OUTPUT)
