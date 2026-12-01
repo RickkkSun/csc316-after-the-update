@@ -1,2 +1,115 @@
-# csc316-after-the-update
-An interactive CSC316 data story about how four gacha games climb, peak, and hold their rankings after updates.
+# After the Update
+
+[![Demo on GitHub Pages](https://img.shields.io/badge/demo-GitHub%20Pages-2b8a5b)](https://rickkksun.github.io/csc316-after-the-update/)
+[![Frontend HTML, CSS and JavaScript](https://img.shields.io/badge/frontend-HTML%20%2F%20CSS%20%2F%20JS-e65a35)](website/)
+[![Charts built with D3 7.9](https://img.shields.io/badge/charts-D3%207.9-f0a13d)](website/charts.js)
+[![Pipeline on Python 3.10 or newer](https://img.shields.io/badge/pipeline-Python%203.10%2B-2b668e)](pipeline/)
+[![Licenses and credits](https://img.shields.io/badge/licenses-see%20notices-2278a7)](LICENSES.md)
+
+**Four games. Eighteen releases. One group chat ready to call the race too early.**
+
+Brant's release climbed **157 places**. Mavuika's climbed **45**. The victory emotes are already in the chat. Whose update actually ranked higher, and who was still in the Top 50 a week later?
+
+Make your pick before you open the reveal.
+
+**[Explore the live story](https://rickkksun.github.io/csc316-after-the-update/)** | [Read the data](#the-data) | [Run it locally](#run-it-locally)
+
+[![After the Update opening scene, with Genshin Impact artwork and a button to explore the ranking story](docs/images/hero.png)](https://rickkksun.github.io/csc316-after-the-update/)
+
+## The story
+
+We built this interactive data story for players who see a ranking screenshot in a game community and want to know what happened after the camera stopped rolling.
+
+| Chapter | What to try | What it reveals |
+| :-- | :-- | :-- |
+| [Timing](https://rickkksun.github.io/csc316-after-the-update/#timing) | Change the jump threshold. | Day 0 and Day 1 accounted for **36 of 353** comparable game-days and **15 of 16** gains of at least 40 places. |
+| [Climb & peak](https://rickkksun.github.io/csc316-after-the-update/#climb) | Sort by largest climb, then by best early rank. | The longest move on the chart can end below a shorter move. The same scale shows both endpoints. |
+| [Staying power](https://rickkksun.github.io/csc316-after-the-update/#hold) | Find the outlined Day 7 column. | **Five of 18** selected releases were in the Top 50 one week after launch. The rows also show departures and returns. |
+| [Daily paths](https://rickkksun.github.io/csc316-after-the-update/#path) | Compare the two March Genshin releases. | Furina and Varesa each logged seven Top 50 days. They reached **#48** and **#51** on Day 7, respectively. |
+
+[![Animation selecting Furina’s Day 7 portrait in Staying power, opening her #48 detail card, and following See daily ranks to Daily paths](docs/images/portrait-demo.gif)](https://rickkksun.github.io/csc316-after-the-update/#hold)
+
+Select Furina’s Day 7 portrait in Staying power to reveal **March 11, #48 and 7 of 13 days in the Top 50** for the March 4 release. Choose **See daily ranks** to follow the same release day by day.
+
+### Back to the group chat
+
+The opening pair returns after Daily paths, this time with the week that followed.
+
+| Measure | Brant · Wuthering Waves | Mavuika · Genshin Impact |
+| :-- | --: | --: |
+| Starting rank | #183 | #49 |
+| Places gained | **157** | **45** |
+| Best early rank | #26 | #4 |
+| Top 50 days out of 13 | 2 | 13 |
+| Day 7 rank | #159 | #15 |
+
+![The Aha scene places Brant and Mavuika side by side with gain, early peak, Top 50 days and Day 7 rank](docs/images/aha.png)
+
+When the next screenshot lands, check **where the game started**, **how high it reached** and **how it held up**. Use the same chart and the same time windows for both releases.
+
+## How to explore
+
+- **Start with the reveal.** Scroll or use the chapter links. Guess which update ranked higher, then open **Reveal the two peaks**.
+- **Look at one game.** The **Game view** buttons filter all four charts. Return to **All games** to restore the full sample.
+- **Inspect a point.** Click or tap a mark. With a keyboard, use **Tab** to reach a mark and **Enter** or **Space** to open its card. Use **Escape** to close it.
+- **Follow the release.** Where available, choose **See daily ranks** from the detail card. Use the two March releases as a worked example of what a day count can hide.
+- **Take the data with you.** Open **Data & methods** to download the event-level records or game summaries.
+
+## The data
+
+The study covers **Genshin Impact**, **Honkai: Star Rail**, **Wuthering Waves** and **Arknights**. The ranking source is Qimai's **China iPhone all-apps grossing chart**. The archived series runs from **December 25, 2024 through April 10, 2025**, which covers the pre-release and follow-up days for the selected Q1 2025 releases. The archive has **428 game-date records**, with **417 observed ranks** and **11 missing ranks**. Official release announcements provide the event dates and are linked in the catalogue.
+
+| Measure | Definition |
+| :-- | :-- |
+| Day 0 | The official start date of the selected release. |
+| Starting rank | The median of Days −3, −2 and −1. All three ranks must be present. |
+| Best early rank | The best position between Day 0 and Day 3. On this chart, **#1 is highest**. |
+| Places gained | Starting rank minus best early rank. |
+| Top 50 days | The number of days at #50 or better from Day 0 through Day 12, including returns. |
+| Day 7 rank | The actual observed rank one week after release. |
+
+The climb chart uses **17 complete pairs** because one Wuthering Waves release was missing a baseline observation. All **18 releases** have a complete 13-day follow-up. A one-day change uses two consecutive observed ranks, and the timing view counts Day 0 and Day 1 as the release window. The sample covers selected events and one chart. The analysis describes relative positions and timing. Revenue, player counts and causal effects require other evidence.
+
+Browse the [data dictionary](docs/data-dictionary.md), [pipeline notes](pipeline/README.md), [event catalogue](pipeline/raw/event_catalog_q1_2025.csv), [event data](website/data/events.csv) and [game summaries](website/data/summary.csv).
+
+## Run it locally
+
+### Open the standalone build
+
+Download or clone the repository and open `docs/index.html` in a modern browser. The charts, fonts and CSV downloads are bundled in that file. The original source links open external sites.
+
+### Run the editable site
+
+With **Python 3.10+**, run this from the repository root.
+
+```sh
+python3 -m http.server 8000 --directory website
+```
+
+Open [http://localhost:8000](http://localhost:8000).
+
+### Rebuild the data and standalone page
+
+```sh
+python3 -B pipeline/build_event_data.py
+python3 -B build.py
+```
+
+The data script checks the source records, aligns the release windows and regenerates the chart payloads and CSV files. The build script bundles the website into `docs/index.html`, the same standalone file served by GitHub Pages. Both scripts use the Python standard library. The browser uses HTML, CSS and vanilla JavaScript with vendored **D3 7.9**.
+
+## Repository map
+
+| Path | Contents |
+| :-- | :-- |
+| `website/` | Editable website, SVG chart code, assets and chart-ready data. |
+| `pipeline/` | Qimai exports, official event catalogue, cleaned ranks and the data preparation script. |
+| `docs/index.html` | Built standalone page for offline viewing. |
+| `docs/` | Data dictionary and README images. |
+| `DESIGN.md` | Design decisions behind the storyboard and the interactive charts. |
+
+## Team and credits
+
+**Rick Sun, Ina Wang and Haiwen Yi**  
+CSC316 Data Visualization, University of Toronto.
+
+The music-note control links to the official release of “Space Walk” by HOYO-MiX. Character and background artwork retain their respective creator credits. The site lists the original sources, and the repository includes the [artwork credits](website/assets/game-artwork-sources.txt), [portrait credits](website/assets/character-art-sources.txt), [DINish font license](website/assets/DINish-OFL.txt) and [D3 license](website/vendor/D3-LICENSE).

@@ -1,0 +1,21 @@
+China App Store listing artwork. Retrieved 2026-11-29. These identify the games and are not archived Q1 2025 icons.
+
+Genshin Impact (原神)
+File: genshin-impact.png (1024 x 1024 RGB)
+Store: https://apps.apple.com/cn/app/id1467190251
+Artwork: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/ab/ae/bfabaee8-79c9-c80e-8cea-0aeb5a8f898d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png
+
+Honkai: Star Rail (崩坏：星穹铁道)
+File: honkai-star-rail.png (1024 x 1024 RGB)
+Store: https://apps.apple.com/cn/app/id1523037824
+Artwork: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/96/83/7996837b-22e5-4eec-f395-150b8cfc3ca1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png
+
+Wuthering Waves (鸣潮)
+File: wuthering-waves.png (1024 x 1024 RGB)
+Store: https://apps.apple.com/cn/app/id6450693428
+Artwork: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/b5/e7/21b5e794-b277-cbaa-406e-f93535bec0de/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png
+
+Arknights (明日方舟)
+File: arknights.png (1024 x 1024 RGB)
+Store: https://apps.apple.com/cn/app/id1454663939
+Artwork: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/7f/6d/617f6d74-5328-fd8c-6df4-0b709977abb9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png

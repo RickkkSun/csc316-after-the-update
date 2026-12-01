@@ -1,0 +1,25 @@
+Theme illustrations and featured-character portraits
+Character selection uses the archived event catalog and its publisher announcement links. One featured character represents each release or rerun.
+
+star-rail game backdrop: https://blog.playstation.com/tachyon/2025/01/37f8f55b0888e7d31d88e503519adea975fa27b0-scaled.jpg
+wuthering game backdrop: https://blog.playstation.com/tachyon/2045/03/5cf8e80bb01a9d97a5cf5681a4ce37f02c77aef3.jpg
+rhodes game backdrop: https://raw.githubusercontent.com/yuanyan3060/Arknights-Bot-Resource/HEAD/skin/char_2026_yu_2b.png
+Mavuika: https://enka.network/ui/UI_AvatarIcon_Mavuika.png
+Arlecchino: https://enka.network/ui/UI_AvatarIcon_Arlecchino.png
+Mizuki: https://enka.network/ui/UI_AvatarIcon_Mizuki.png
+Furina: https://enka.network/ui/UI_AvatarIcon_Furina.png
+Varesa: https://enka.network/ui/UI_AvatarIcon_Varesa.png
+The Herta: https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/avatar/1401.png
+Aglaea: https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/avatar/1402.png
+Tribbie: https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/avatar/1403.png
+Mydei: https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/avatar/1404.png
+Carlotta: https://raw.githubusercontent.com/ryanbenson/wuthering-waves-assets/HEAD/images/Carlotta.png
+Roccia: https://raw.githubusercontent.com/ryanbenson/wuthering-waves-assets/HEAD/images/Roccia.png
+Phoebe: https://raw.githubusercontent.com/ryanbenson/wuthering-waves-assets/HEAD/images/Phoebe.png
+Brant: https://raw.githubusercontent.com/ryanbenson/wuthering-waves-assets/HEAD/images/Brant.png
+Cantarella: https://raw.githubusercontent.com/ryanbenson/wuthering-waves-assets/HEAD/images/Cantarella.png
+Yu: https://raw.githubusercontent.com/yuanyan3060/Arknights-Bot-Resource/HEAD/avatar/char_2026_yu.png
+Entelechia: https://raw.githubusercontent.com/yuanyan3060/Arknights-Bot-Resource/HEAD/avatar/char_4010_etlchi.png
+Necrass: https://raw.githubusercontent.com/yuanyan3060/Arknights-Bot-Resource/HEAD/avatar/char_450_necras.png
+Logos: https://raw.githubusercontent.com/yuanyan3060/Arknights-Bot-Resource/HEAD/avatar/char_4133_logos.png
+March 20, 2025: Logos represents one eligible six-star operator in this selectable pool. Operator list: https://ak.hypergryph.com/news/9616
